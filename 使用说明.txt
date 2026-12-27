@@ -1,8 +1,8 @@
-满区鼠标 · Manqu Cursor 1.0
+满区鼠标 · Manqu Cursor 1.1
 ==========================
 
 这是一个 macOS 菜单栏小工具。满区保留 PetViewer 原版灰发蠕虫画风：
-你移动指针，它拱着追；左键小跳，右键招手；停下来会看向指针，
+你移动指针，它伸展身体、拉动后半段并拱起向前；左键小跳，右键招手；停下来会看向指针，
 过一会儿会缩起来。它不挡点击，也不修改系统鼠标主题。
 
 怎么用
@@ -25,6 +25,7 @@
 内置 --self-test（图集、朝向、追随/点击/休眠逻辑）及 --window-test
 （登录的 Mac 桌面上短暂创建本应用窗口，不注入用户鼠标/按键）。
 
+本版修复五个原始图集问题格，包含双向连续蠕动。原图集不覆盖。
 素材来源：https://github.com/noir-hedgehog/PetViewer/tree/451d85a00bc9b43a581ecf425315dc7ba2bc417f/assets/manqu
 参考体验：https://github.com/brocketdesign/cat-cursor
 仅参考互动；没有复用 Cat Cursor 的源码、模型、原画或音效。

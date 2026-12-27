@@ -12,7 +12,7 @@ for arch in arm64 x86_64; do
 done
 xcrun lipo -create "$copy/arm64" "$copy/x86_64" -output "$app/Contents/MacOS/ManquCursor"
 cp Info.plist "$app/Contents/"
-cp Resources/{favicon.png,pet.json,spritesheet.webp} "$app/Contents/Resources/"
+cp Resources/{favicon.png,pet.json,spritesheet.webp,atlas-fixed.png,crawl-right.png,crawl-left.png} "$app/Contents/Resources/"
 mkdir -p "$copy/Manqu.iconset"
 for s in 16 32 128 256 512; do
   sips -z "$s" "$s" Resources/favicon.png --out "$copy/Manqu.iconset/icon_${s}x${s}.png" >/dev/null

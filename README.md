@@ -4,11 +4,16 @@
 
 **原生 macOS 菜单栏应用，适用于 macOS 14 或更新版本（Apple Silicon / Intel）。**
 
+## 1.1.0：一拱一拱地爬
+
+修复原图集五个确定问题格（两张反向首帧、两张断切、一个有碎片的帧）。左右各 64 个连续步态，身体伸展、收尾、圆拱、伸展与真实移动位移配合。转向在身体收拢时优先发生，不再依靠高速平移＋原八帧跳切。原始资产保留；[详细图集修复记录](ATLAS-REPAIR.md)。
+
 ## 下载与使用
 
-- [下载应用及源码 ZIP](../../releases/download/v1.0.0/Manqu-Cursor-macOS-v1.0.zip)
-- [观看 17.8 秒效果视频](../../releases/download/v1.0.0/Manqu-Cursor-Demo.mp4)
-- [完整发布记录](../../releases/tag/v1.0.0)
+- [下载应用及源码 ZIP](../../releases/download/v1.1.0/Manqu-Cursor-macOS-v1.1.0.zip)
+- [观看 17.8 秒效果视频](../../releases/download/v1.1.0/Manqu-Cursor-v1.1-Demo.mp4)
+- [同输入轨迹 1.0 vs 1.1 对比视频](../../releases/download/v1.1.0/Manqu-Cursor-v1.0-v1.1-AB.mp4)
+- [完整发布记录](../../releases/tag/v1.1.0)
 
 解压 ZIP 后打开「满区鼠标.app」，菜单栏会出现满区头像。菜单可切换大小、收起或显示满区、开关点击动效和退出。默认保留系统鼠标箭头；也可以选择紫色光点标记真实点击位置。此可选模式在部分应用或远程桌面中可能有不同表现，保留系统箭头最稳妥。
 
@@ -32,7 +37,7 @@ app="Source/build/满区鼠标.app"
 "$app/Contents/MacOS/ManquCursor" --window-test
 ```
 
-- `--self-test`：图集尺寸、73 个预期帧、16 个方向索引、追随、左右方向、点击、休眠唤醒、多屏边缘、点击动效关闭。
+- `--self-test`：图集尺寸、74 个原始可用帧、128 个连续蠕动帧、相位与位移同步、16 个方向索引、追随、左右方向、点击、休眠唤醒、多屏边缘、点击动效关闭。
 - `--window-test`：登录的 macOS GUI 中核验实际菜单栏、透明非激活窗口、鼠标穿透、窗口呈现与清理。使用合成内部输入，不注入真实用户鼠标或按键。
 - 已在 Apple Silicon Mac mini / macOS 26.5.1 实测；Intel 仅编译与打包，尚未实机验收。人工桌面交互及可选紫点替代系统箭头模式未实机验收。
 
