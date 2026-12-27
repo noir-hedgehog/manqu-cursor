@@ -28,4 +28,4 @@
 素材来源：https://github.com/noir-hedgehog/PetViewer/tree/451d85a00bc9b43a581ecf425315dc7ba2bc417f/assets/manqu
 参考体验：https://github.com/brocketdesign/cat-cursor
 仅参考互动；没有复用 Cat Cursor 的源码、模型、原画或音效。
-满区是灰泽满的同人宠物；本包仅私下交付，未发布。
+满区是灰泽满的同人宠物；本包经用户授权公开提供下载；不授予第三方素材再发行或商业使用权。详见 NOTICE.md。
